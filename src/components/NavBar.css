@@ -1,0 +1,102 @@
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 40px;
+
+    background:#2c3e50;
+
+    color:white;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+}
+
+.logo h2{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:30px;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#00d4ff;
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+
+padding:20px;
+
+}
+
+.nav-links{
+
+margin-top:15px;
+
+flex-direction:column;
+
+text-align:center;
+
+gap:15px;
+
+}
+
+}
+.mode-btn{
+
+    background:#3498db;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.mode-btn:hover{
+
+    background:#217dbb;
+
+}

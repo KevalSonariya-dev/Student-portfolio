@@ -1,26 +1,35 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
-import Header from "./components/Header"
-import About from "./components/About"
-import Skills from "./components/Skills"
-import Footer from "./components/Footer"
+import "./App.css";
+import { Routes, Route } from "react-router-dom";
+import { useState } from "react";
+
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import Projects from "./pages/Projects";
+import Contact from "./pages/Contact";
+import NotFound from "./pages/NotFound";
 
 function App() {
-  const skills = ["Java", "React", "Spring Boot","JavaScript","HTML","CSS"];
-  const [count, setCount] = useState(0)
-
+  const [darkMode, setDarkMode] = useState(false);
   return (
-    <>
-    <Header name="Keval Sonariya" />
-      <About />
+    <div className={darkMode ? "dark" : "light"}>
+      <Navbar
+        darkMode={darkMode}
+        setDarkMode={setDarkMode}
+      />
 
-      <Skills skillList={skills} />
-       <Footer />
-    </>
-  )
+      <div className="container">
+
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+
+      </div>
+
+    </div>
+  );
 }
 
-export default App
+export default App;
