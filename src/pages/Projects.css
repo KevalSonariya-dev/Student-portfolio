@@ -1,0 +1,124 @@
+.projects-page {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.projects-page h1 {
+  font-size: 36px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 15px;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  margin-bottom: 35px;
+}
+
+.search-box:focus {
+  box-shadow: 0 0 8px rgba(52,152,219,.3);
+}
+
+.repo-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+  gap: 25px;
+}
+
+.repo-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 6px 15px rgba(0,0,0,.1);
+  transition: .3s;
+}
+
+.repo-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,.15);
+}
+
+.repo-card h2 {
+  color: #3498db;
+  margin-bottom: 15px;
+}
+
+.repo-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.repo-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.updated {
+  color: #888;
+  font-size: 14px;
+}
+
+.repo-card a {
+  display: inline-block;
+  margin-top: 20px;
+  background: #3498db;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.repo-card a:hover {
+  background: #217dbb;
+}
+
+.dark .repo-card {
+  background: #1f2937;
+}
+
+.dark .repo-card p,
+.dark .repo-card h2,
+.dark .updated,
+.dark .repo-info {
+  color: white;
+}
+
+.dark .projects-page h1 {
+  color: white;
+}
+
+.dark .subtitle {
+  color: #ddd;
+}
+
+.dark .search-box {
+  background: #2d3748;
+  color: white;
+  border: 2px solid #3498db;
+}
+
+@media(max-width:768px){
+
+.projects-page h1{
+font-size:28px;
+}
+
+.repo-container{
+grid-template-columns:1fr;
+}
+
+}
