@@ -1,8 +1,29 @@
+import "./Header.css";
+
 function Header({ name }) {
   return (
-    <header>
-      <h1>{name}'s Portfolio</h1>
-    </header>
+    <section className="hero">
+
+      <div className="hero-text">
+
+        <h1>Hi, I'm <span>{name}</span></h1>
+
+        <h2>B.Tech Information Technology Student</h2>
+
+        <p>
+          Passionate about Web Development, Java,
+          Spring Boot and building modern applications.
+        </p>
+
+        <a href="/projects">
+          <button className="hero-btn">
+            View Projects
+          </button>
+        </a>
+
+      </div>
+
+    </section>
   );
 }
 

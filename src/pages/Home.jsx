@@ -3,32 +3,27 @@ import About from "../components/About";
 import Skills from "../components/Skills";
 import Footer from "../components/Footer";
 
+import "./Home.css";
+
 function Home() {
 
-    const skills = [
-        "Java",
-        "React",
-        "Spring Boot",
-        "JavaScript",
-        "HTML",
-        "CSS"
-    ];
+  return (
 
-    return (
+    <>
 
-        <>
+      <Header
+        name="Keval Sonariya"
+      />
 
-            <Header name="Keval Sonariya" />
+      <About />
 
-            <About />
+      <Skills />
 
-            <Skills skillList={skills} />
+      <Footer />
 
-            <Footer />
+    </>
 
-        </>
-
-    );
+  );
 
 }
 
